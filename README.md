@@ -1,6 +1,6 @@
 # Simple House Price Predictor (From Scratch) 🏡
 
-A simple Python model built from scratch using raw math to predict house prices in Bengaluru based on **Square Footage**, **BHK**, and **Bathrooms**. 
+A simple Python model built from scratch using raw math to predict house prices, based on **Square Footage**, **BHK**, and **Bathrooms**. 
 
 Instead of using libraries like `scikit-learn`, this calculates the errors and updates its own parameters manually using Gradient Descent matrix math.
 
